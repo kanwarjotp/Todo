@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "lRjAqjIZiyE=",
+  "dgSpecHash": "REdmxfojL80=",
   "success": true,
   "projectFilePath": "/Users/Kanwar/Repositories/basic todo/TodoApi/TodoApi.csproj",
   "expectedPackageFiles": [
@@ -9,7 +9,20 @@
     "/Users/Kanwar/.nuget/packages/microsoft.entityframeworkcore.abstractions/10.0.11/microsoft.entityframeworkcore.abstractions.10.0.11.nupkg.sha512",
     "/Users/Kanwar/.nuget/packages/microsoft.entityframeworkcore.analyzers/10.0.11/microsoft.entityframeworkcore.analyzers.10.0.11.nupkg.sha512",
     "/Users/Kanwar/.nuget/packages/microsoft.entityframeworkcore.inmemory/10.0.11/microsoft.entityframeworkcore.inmemory.10.0.11.nupkg.sha512",
-    "/Users/Kanwar/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+    "/Users/Kanwar/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512",
+    "/Users/Kanwar/.nuget/packages/namotion.reflection/3.5.0/namotion.reflection.3.5.0.nupkg.sha512",
+    "/Users/Kanwar/.nuget/packages/newtonsoft.json/13.0.3/newtonsoft.json.13.0.3.nupkg.sha512",
+    "/Users/Kanwar/.nuget/packages/njsonschema/11.6.1/njsonschema.11.6.1.nupkg.sha512",
+    "/Users/Kanwar/.nuget/packages/njsonschema.annotations/11.6.1/njsonschema.annotations.11.6.1.nupkg.sha512",
+    "/Users/Kanwar/.nuget/packages/njsonschema.newtonsoftjson/11.6.1/njsonschema.newtonsoftjson.11.6.1.nupkg.sha512",
+    "/Users/Kanwar/.nuget/packages/njsonschema.yaml/11.6.1/njsonschema.yaml.11.6.1.nupkg.sha512",
+    "/Users/Kanwar/.nuget/packages/nswag.annotations/14.7.1/nswag.annotations.14.7.1.nupkg.sha512",
+    "/Users/Kanwar/.nuget/packages/nswag.aspnetcore/14.7.1/nswag.aspnetcore.14.7.1.nupkg.sha512",
+    "/Users/Kanwar/.nuget/packages/nswag.core/14.7.1/nswag.core.14.7.1.nupkg.sha512",
+    "/Users/Kanwar/.nuget/packages/nswag.core.yaml/14.7.1/nswag.core.yaml.14.7.1.nupkg.sha512",
+    "/Users/Kanwar/.nuget/packages/nswag.generation/14.7.1/nswag.generation.14.7.1.nupkg.sha512",
+    "/Users/Kanwar/.nuget/packages/nswag.generation.aspnetcore/14.7.1/nswag.generation.aspnetcore.14.7.1.nupkg.sha512",
+    "/Users/Kanwar/.nuget/packages/yamldotnet/16.3.0/yamldotnet.16.3.0.nupkg.sha512"
   ],
   "logs": [
     {
